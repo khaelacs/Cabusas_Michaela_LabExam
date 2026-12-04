@@ -4,14 +4,11 @@
 @media(max-width:1250px){.auth-layout{column-gap:40px}.header-inner{gap:16px}nav{gap:12px;font-size:13px}.hero{padding:24px}.form-card{padding:32px}.header-inner .brand img{width:155px}}
 @media(max-width:850px){.auth-layout{grid-template-columns:1fr;width:min(100% - 32px,640px);gap:24px;padding:24px 0}.hero{min-height:0}.hero img{height:auto;aspect-ratio:576/440}.form-card{max-width:none;min-height:0}.header-inner{flex-wrap:wrap}.header-inner nav{order:3;width:100%;justify-content:center}.footer-inner{grid-template-columns:1fr 1fr;min-height:0;padding:32px 24px;gap:24px}.header-actions .button{padding:8px 14px;min-height:40px}.hero h2,h1{font-size:28px;line-height:36px}}
 @media(max-width:420px){.form-card,.hero{padding:20px}.footer-inner{grid-template-columns:1fr}.header-inner{padding:12px}.header-inner .brand img{width:125px}.header-actions{gap:5px}.header-actions .button{padding:8px 10px;font-size:14px}}
-/* Keep desktop hero height at 612px for the two-line description. */
 .hero p{margin-bottom:8px}.registration-card .field{margin-bottom:12px}.registration-card .intro{margin-bottom:14px}.registration-card .switch{margin-top:16px}
 
-/* Keep the navigation and authentication controls together. */
 @media(min-width:851px){.header-inner{gap:18px} .header-inner nav{gap:16px;flex-wrap:nowrap}.header-actions{flex-shrink:0}}
 @media(min-width:851px) and (max-width:1100px){.header-inner{gap:12px;padding-inline:16px}.header-inner nav{gap:10px;font-size:12px}.header-inner .brand img{width:145px}.header-actions .button{padding:8px 14px;font-size:14px}}
 @media(max-width:850px){.header-inner>.brand{margin-right:auto}}
-/* Readable, scrollable legal notices with a visible close button. */
 .legal-dialog{width:min(700px,calc(100% - 32px));max-width:none;max-height:85vh;max-height:85dvh;padding:28px;overflow:auto;background:var(--white)}
 .legal-dialog .legal-date{font-size:13px;color:var(--secondary);margin:6px 0 20px}
 .legal-content h3{color:var(--dark);font-size:18px;line-height:1.4;font-weight:600;margin:20px 0 8px}
