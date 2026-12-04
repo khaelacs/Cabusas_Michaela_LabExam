@@ -29,6 +29,6 @@ page_start('Login'); ?>
 <form method="post" action="login.php" novalidate><input type="hidden" name="csrf" value="<?= e(csrf()) ?>">
 <div class="field"><label for="email">EMAIL</label><input id="email" name="email" type="email" autocomplete="email" value="<?= e($email) ?>" placeholder="Enter email address" required<?= error_attrs($errors,'email') ?>><?php field_error($errors,'email'); ?></div>
 <?php password_field('password','PASSWORD','Enter your password',$errors,'current-password'); ?>
-<div class="login-options"><label class="remember"><input type="checkbox" name="remember" value="1" <?= $remember?'checked':'' ?>> Remember email</label></div>
+<div class="login-options"><label class="remember"><input type="checkbox" name="remember" value="1" <?= $remember?'checked':'' ?>> Remember Me</label></div>
 <button type="submit" class="button submit">Log In</button></form><p class="switch">Don't have an account? <a href="register.php">Sign Up</a></p></section></main>
 <?php page_end(); ?>
