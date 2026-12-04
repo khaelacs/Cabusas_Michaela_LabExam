@@ -1,4 +1,3 @@
-// Password visibility and informational dialogs. Validation remains in PHP.
 document.querySelectorAll('[data-password]').forEach(button => {
   button.addEventListener('click', () => {
     const field = document.getElementById(button.dataset.password);
