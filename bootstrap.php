@@ -13,7 +13,6 @@ function get_flash(): string { $m = $_SESSION['flash'] ?? ''; unset($_SESSION['f
 function account_store(callable $fn): mixed {
     $dir = __DIR__.'/../storage';
     if (!is_dir($dir) && !mkdir($dir, 0700, true)) throw new RuntimeException('Storage unavailable');
-    // The lock serializes read/write operations, including duplicate email checks.
     $lock = fopen($dir.'/users.lock', 'c');
     if (!$lock) throw new RuntimeException('Storage unavailable');
     try {
